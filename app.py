@@ -56,10 +56,10 @@ def calcular_exato(largura_chao, comprimento_chao, tipo_telha, inclinacao, senti
     # Se a água cai no sentido da LARGURA (Frente), então a 'Caída' corre ao longo do Comprimento.
     # Se a água cai no sentido do COMPRIMENTO (Lateral), então a 'Caída' corre ao longo da Largura.
 
-    if sentido_caida == "Caindo para a Frente/Fundo (Sentido do Comprimento)":
+    if sentido_caida == "Caída para a Frente (Sentido do Comprimento)":
         dimensao_base = largura_chao  # As telhas ficam lado a lado na largura
         dimensao_caida = comprimento_chao
-    else:  # "Caindo para as Laterais (Sentido da Largura)"
+    else:  # "Caída para as Laterais (Sentido da Largura)"
         dimensao_base = comprimento_chao
         dimensao_caida = largura_chao
 
@@ -104,7 +104,7 @@ def calcular_exato(largura_chao, comprimento_chao, tipo_telha, inclinacao, senti
 
 # --- 3. INTERFACE ---
 st.title("👷‍♂️ Mestre de Obras AI")
-st.markdown("### Calculadora de Montagem (Peça a Peça)")
+st.markdown("### Calculadora de Telhas")
 
 with st.sidebar:
     st.header("1. Geometria")
@@ -120,7 +120,7 @@ with st.sidebar:
                        ["Caindo para a Frente/Fundo (Sentido do Comprimento)",
                         "Caindo para as Laterais (Sentido da Largura)"])
 
-    st.info(f"💡 Dica: Mude o 'Sentido' acima para ver a mágica do 24 vs 25 telhas.")
+    st.info(f"💡 Dica: O caimento é sempre pro lado que vai a calha.")
 
     st.markdown("---")
     st.header("3. Material")
