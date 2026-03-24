@@ -6,7 +6,6 @@ Uma aplicação desenvolvida em Python para automatizar o cálculo de materiais 
 O cálculo manual de materiais para cobertura (ripas, caibros, telhas, etc.) costuma ser demorado e sujeito a erros humanos. O **Mestre de Obras AI** recebe as dimensões da obra e retorna instantaneamente a lista de materiais necessários, otimizando o tempo de atendimento ao cliente e garantindo a margem correta de vendas.
 
 ## 🛠️ Tecnologias Utilizadas
-## 🛠️ Tecnologias Utilizadas
 * **Python:** Linguagem principal responsável pela lógica matemática e arquitetura do software.
 * **Streamlit:** Framework utilizado para construir a interface web interativa, transformando o script em uma aplicação amigável e acessível para o uso diário em balcões de vendas.
 
